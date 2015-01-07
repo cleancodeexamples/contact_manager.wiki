@@ -1,1 +1,3 @@
 Contact Manager is a tool to help people to deal with their contacts. It act as a gateway between several providers (Google, Office 365, ...) and provide features like prefered contact facilities (mail, phone, ...), last time contacted, notes, ...
+
+The project is designed to learn how clean architecture work and is here to provide a simple example or such architecture.
